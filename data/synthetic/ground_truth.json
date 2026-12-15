@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "mule_accounts": [
+    "MULE_001",
+    "MULE_002",
+    "MULE_003"
+  ],
+  "suspicious_transaction_ids": [
+    "TX_0000501",
+    "TX_0000502",
+    "TX_0000503",
+    "TX_0000504",
+    "TX_0000505",
+    "TX_0000506",
+    "TX_0000507",
+    "TX_0000508",
+    "TX_0000509",
+    "TX_0000510",
+    "TX_0000511",
+    "TX_0000512",
+    "TX_0000513",
+    "TX_0000514",
+    "TX_0000515",
+    "TX_0000516",
+    "TX_0000517"
+  ],
+  "typologies": {
+    "MULE_001": "funnel",
+    "MULE_002": "rapid_pass_through",
+    "MULE_003": "burst_and_drain"
+  }
+}

@@ -29,6 +29,7 @@ def build_account_features(
     df["timestamp"] = pd.to_datetime(
         df["timestamp"],
         utc=True,
+        format="ISO8601",
         errors="raise",
     )
 
